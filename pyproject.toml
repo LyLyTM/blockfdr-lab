@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blockfdr-lab"
+version = "0.1.0"
+description = "Exact simulation of online k-boundary FDR control (BLOCK, arXiv:2612.28908)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["blockfdr_lab"]
